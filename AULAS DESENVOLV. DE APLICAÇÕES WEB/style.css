@@ -1,0 +1,15 @@
+
+/* tag = p, h1, label...
+class = .NomeDaClasse
+id = #NomeDoIdentificador = Não pode se repetir
+
+Se ligue em como altera a proporção de imagens no paint. */
+
+body{ background-color: blue; }
+
+.container{ display: flex; }
+.teste{ padding: 25px; }
+
+p{ color: #fff; font-size: 30px; font-family: cursive; }
+
+p:hover{ color: black; }
